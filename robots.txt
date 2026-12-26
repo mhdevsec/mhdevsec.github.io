@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://codelikeits1999.com/sitemap.xml
