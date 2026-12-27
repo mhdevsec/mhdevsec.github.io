@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://codelikeits1999.com/lessons-from-the-ai-home-lab-power-save-part-4.html",
+            "url": "https://codelikeits1999.com/lessons-from-the-ai-home-lab-power-save-part-4.html",
+            "title": "Lessons From The AI Home Lab - Power Save - Part 4",
+            "summary": "Power Consumption For my home lab, power consumption is not a huge issue, but GPUs are power hungry. The AI Inference Engine B-line caps the consumption for my Intel Arc B70 Pro at 220w per card. But it mostly sits idle. Unfortunately the Intel Arc&hellip;",
+            "content_html": "<h2>Power Consumption</h2>\n<p>For my home lab, power consumption is not a huge issue, but GPUs are power hungry. The AI Inference Engine B-line caps the consumption for my Intel Arc B70 Pro at 220w per card. But it mostly sits idle. Unfortunately the Intel Arc Cards have a slightly higher idle power draw than other cards. My 10 year old Xeon is  </p>\n<p>Another measurement is tokens/joule. It measures the watt efficiency. That measurement is more important before you buy the card, or when to replace the ones you already have.</p>\n<p>Idle power draw is determined how effective the system can sleep. The CPU can adjust its frequency and voltage. It has several different sleep states. Even the PCI bus can sleep. It is possible to let the system self-manage or let the OS do it.</p>\n<ul>\n<li>CPU C-States</li>\n<li><span style=\"font-size: inherit;\">ASPM, Active-State Power Management for PCIe devices</span></li>\n</ul>\n<p>Not having ASPM Settings enabled, makes it harder for the OS to tell the GPUs to go into power save mode. Bios settings can influence powerdraw quite considerable. </p>\n<p>My concern is primarily idle power draw. Having the lab running 24 hours per day can add up. It currently idles at 110 watts. The idle power draw on an Nvidia DGX Spark is about 25w, but that machine costs almost 10000 dollars now where I live. </p>\n<p> </p>\n<p> </p>\n<p> </p>\n<p> </p>",
+            "author": {
+                "name": "Mattias Hogstrom"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-27T08:14:14+01:00",
+            "date_modified": "2026-12-27T09:44:52+01:00"
+        },
+        {
             "id": "https://codelikeits1999.com/lessons-from-the-ai-home-lab-b-lineqwen4-part-3.html",
             "url": "https://codelikeits1999.com/lessons-from-the-ai-home-lab-b-lineqwen4-part-3.html",
             "title": "Lessons From The AI Home Lab - B-line+Qwen4 - Part 3",
