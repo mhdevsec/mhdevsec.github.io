@@ -3,7 +3,7 @@
     <title>Code Like Its 1999</title>
     <link href="https://codelikeits1999.com/feed.xml" rel="self" />
     <link href="https://codelikeits1999.com" />
-    <updated>2026-12-28T09:07:21+01:00</updated>
+    <updated>2026-12-28T09:45:56+01:00</updated>
     <author>
         <name>Mattias Hogstrom</name>
     </author>
@@ -105,7 +105,8 @@
 </figure>
 <h2>How I use my AI</h2>
 <p>I do have a paid yearly subscription to Claude Pro, but I wanted to learn how to host my own AI for whenever I run out of credits, models get censored, or tokens gets too expensive. </p>
-<p>I have the programming IDE vscode using my local LLM. It uses the plugin Continue, which is an open-source AI coding agent. </p>
+<p>I have the programming IDE vscode using my local LLM. It uses the plugin Continue, which is an open-source AI coding agent. It is connected to my locally hosted AI.</p>
+<p>I also have a <a href="https://clawbox.com" target="_blank" rel="noopener noreferrer">ClawBox</a> , which is an Nvidia Jetson Orin Nano bundled with a preinstalled version of <a href="https://openclaw.ai" target="_blank" rel="noopener noreferrer">OpenClaw</a>.  It is a low-powered linux machine with 8GB of GPU memory.</p>
 <p> </p>
 <p> </p>
 <p> </p>
