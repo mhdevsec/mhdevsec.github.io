@@ -9,12 +9,20 @@
 <lastmod>2026-12-28T22:53:24+01:00</lastmod>
 </url>
 <url>
+<loc>https://codelikeits1999.com/choosing-the-llm-inference-engine-2.html</loc>
+<lastmod>2026-12-28T23:28:53+01:00</lastmod>
+</url>
+<url>
 <loc>https://codelikeits1999.com/choosing-the-llm-inference-engine.html</loc>
-<lastmod>2026-12-27T17:42:01+01:00</lastmod>
+<lastmod>2026-12-28T23:27:34+01:00</lastmod>
+</url>
+<url>
+<loc>https://codelikeits1999.com/configure-vscode-to-use-local-llm.html</loc>
+<lastmod>2026-12-28T23:17:05+01:00</lastmod>
 </url>
 <url>
 <loc>https://codelikeits1999.com/hardware-and-os-considerations-when-hosting-local-ai.html</loc>
-<lastmod>2026-12-26T10:45:50+01:00</lastmod>
+<lastmod>2026-12-28T23:21:06+01:00</lastmod>
 </url>
 <url>
 <loc>https://codelikeits1999.com/hello.html</loc>
@@ -45,12 +53,47 @@
 </image:image>
 </url>
 <url>
+<loc>https://codelikeits1999.com/lessons-from-the-ai-home-lab-part-1.html</loc>
+<lastmod>2026-12-28T23:24:34+01:00</lastmod>
+</url>
+<url>
 <loc>https://codelikeits1999.com/lessons-from-the-ai-home-lab-power-save-part-4.html</loc>
 <lastmod>2026-12-28T09:45:56+01:00</lastmod>
 </url>
 <url>
+<loc>https://codelikeits1999.com/lessons-part-3.html</loc>
+<lastmod>2026-12-28T23:50:12+01:00</lastmod>
+<image:image>
+<image:loc>https://codelikeits1999.com/media/posts/14/b-line-screenshot-2.png</image:loc>
+<image:title><![CDATA[Image description]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://codelikeits1999.com/media/posts/14/b-line-screenshot-bench.png</image:loc>
+<image:title><![CDATA[Image description]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://codelikeits1999.com/media/posts/14/bline-models-quant.png</image:loc>
+<image:title><![CDATA[Image description]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://codelikeits1999.com/media/posts/14/bline-quant-4bit.png</image:loc>
+<image:title><![CDATA[Image description]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://codelikeits1999.com/media/posts/14/bline-speed.png</image:loc>
+<image:title><![CDATA[Image description]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://codelikeits1999.com/page/2/</loc>
+</url>
+<url>
+<loc>https://codelikeits1999.com/part-4.html</loc>
+<lastmod>2026-12-28T23:35:02+01:00</lastmod>
+</url>
+<url>
 <loc>https://codelikeits1999.com/run-local-llms-on-vscode-and-macos.html</loc>
-<lastmod>2026-12-05T17:25:04+01:00</lastmod>
+<lastmod>2026-12-28T23:19:09+01:00</lastmod>
 </url>
 <url>
 <loc>https://codelikeits1999.com/sun-microsystems-and-sparc.html</loc>
