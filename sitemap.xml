@@ -62,26 +62,26 @@
 </url>
 <url>
 <loc>https://codelikeits1999.com/lessons-part-3.html</loc>
-<lastmod>2026-12-28T23:50:12+01:00</lastmod>
+<lastmod>2026-12-28T23:59:04+01:00</lastmod>
 <image:image>
-<image:loc>https://codelikeits1999.com/media/posts/14/b-line-screenshot-2.png</image:loc>
-<image:title><![CDATA[Image description]]></image:title>
+<image:loc>https://codelikeits1999.com/media/posts/14/b-line-screenshot-2.png =1335x776 "Screenshot from B-Line User Interface"</image:loc>
+<image:title><![CDATA[Image from B-Line User Interface]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://codelikeits1999.com/media/posts/14/b-line-screenshot-bench.png</image:loc>
-<image:title><![CDATA[Image description]]></image:title>
+<image:loc>https://codelikeits1999.com/media/posts/14/b-line-screenshot-bench.png =2468x1194 "Screenshot from the quick benchmark in B-line"</image:loc>
+<image:title><![CDATA[Results from a quick benchmark]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://codelikeits1999.com/media/posts/14/bline-models-quant.png</image:loc>
-<image:title><![CDATA[Image description]]></image:title>
+<image:loc>https://codelikeits1999.com/media/posts/14/bline-models-quant.png =519x211 "2104 different quanizations for the same model"</image:loc>
+<image:title><![CDATA[Image showing 2104 versions of the same model]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://codelikeits1999.com/media/posts/14/bline-quant-4bit.png</image:loc>
-<image:title><![CDATA[Image description]]></image:title>
+<image:loc>https://codelikeits1999.com/media/posts/14/bline-quant-4bit.png =480x72 "Notice 4bit at the end"</image:loc>
+<image:title><![CDATA[Model name containing 4 bit in the name]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://codelikeits1999.com/media/posts/14/bline-speed.png</image:loc>
-<image:title><![CDATA[Image description]]></image:title>
+<image:loc>https://codelikeits1999.com/media/posts/14/bline-speed.png =600x374 "Speed Results"</image:loc>
+<image:title><![CDATA[Speed Results]]></image:title>
 </image:image>
 </url>
 <url>
@@ -89,7 +89,7 @@
 </url>
 <url>
 <loc>https://codelikeits1999.com/part-4.html</loc>
-<lastmod>2026-12-28T23:35:02+01:00</lastmod>
+<lastmod>2026-12-28T23:59:12+01:00</lastmod>
 </url>
 <url>
 <loc>https://codelikeits1999.com/run-local-llms-on-vscode-and-macos.html</loc>
