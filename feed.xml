@@ -20,7 +20,7 @@
         <updated>2026-12-27T08:14:14+01:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Power Consumption For my home lab, power consumption is not a huge issue, but GPUs are power hungry. The AI Inference Engine B-line caps the consumption for my Intel Arc B70 Pro at 220w per card. But it mostly sits idle. Unfortunately the Intel Arc&hellip;
+                    Power Consumption For my home lab, power consumption is not a huge issue, but GPUs are power hungry. The AI Inference Engine B-line caps the&hellip;
                 ]]>
             </summary>
         <content type="html">
@@ -53,7 +53,7 @@
         <updated>2026-12-26T12:37:10+01:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Final Optimizations Big model vs small model A big model that considers 27-35 billion parameters is almost always better than a smaller that considers only 5 billion. The downside is that all parameters need to be compared before a token is produced. A way to&hellip;
+                    Final Optimizations Big model vs small model A big model that considers 27-35 billion parameters is almost always better than a smaller that considers only&hellip;
                 ]]>
             </summary>
         <content type="html">
@@ -72,7 +72,7 @@
 <p>Following various Reddit channels for Intel Arc cards there are posts about new inference engines or forks from existing ones. Sometimes the playbook is hard to reproduce. But one that worked almost out of the box was B-line. <a href="https://github.com/nxtlvlyt/b-line">https://github.com/nxtlvlyt/b-line</a></p>
 <p>It is a High-throughput local LLM inference for Intel Arc Pro B70/B65/B60 targeting the models Muse-Glimmer 1.5, Qwen4, Qwen3.8, DeepSeek, NemoChonk.</p>
 <p>B-line is a fork from <a href="https://github.com/Niluthon/Xenithium">https://github.com/Niluthon/Xenithium</a></p>
-<figure class="post__image"><img loading="lazy" src="https://codelikeits1999.com/media/posts/5/b-line-screenshot.png" alt="Screenshot from B-line" width="1335" height="776" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-xs.png 640w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-sm.png 768w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-md.png 1024w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-lg.png 1366w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-xl.png 1600w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-2xl.png 1920w">
+<figure class="post__image"><img loading="lazy" src="https://codelikeits1999.com/media/posts/5/b-line-screenshot.png" alt="Screenshot from B-line" width="1335" height="776" sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-xs.png 300w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-sm.png 480w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-md.png 768w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-lg.png 1024w">
 <figcaption>Screenshot from B-line user interface</figcaption>
 </figure>
 <p>I had trouble starting it at first . It was due to an identifed issue that the PCIe buses of my GPUs were not connected. It is needed so they can directly communicate, otherwise they would have to communicate via the CPU, which would slow down performance.</p>
@@ -83,7 +83,7 @@
 <div>{PCI_VENDOR_ID_INTEL, 0x6f01, REQ_SAME_HOST_BRIDGE},</div>
 <p>After recompiling the kernel, B-line started up correctly.</p>
 <p>An internal benchmark gives 400+ tokens/second.<br>I have no reason to distrust it. Using it from vscode seems instant.</p>
-<figure class="post__image"><img loading="lazy" src="https://codelikeits1999.com/media/posts/5/b-line-screenshot-bench.png" alt="" width="2468" height="1194" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-bench-xs.png 640w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-bench-sm.png 768w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-bench-md.png 1024w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-bench-lg.png 1366w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-bench-xl.png 1600w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-bench-2xl.png 1920w">
+<figure class="post__image"><img loading="lazy" src="https://codelikeits1999.com/media/posts/5/b-line-screenshot-bench.png" alt="" width="2468" height="1194" sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-bench-xs.png 300w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-bench-sm.png 480w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-bench-md.png 768w ,https://codelikeits1999.com/media/posts/5/responsive/b-line-screenshot-bench-lg.png 1024w">
 <figcaption>Screenshot from the quick benchmark in B-line</figcaption>
 </figure>
 <h2>Qwen3.8-27B-Coder FP8 vs Qwen4-35B-A3B 4bit</h2>
@@ -91,16 +91,16 @@
 <p>Qwen4 was not available when I started. Qwen4 is more capable, faster and has better support for speculative token generation. Accuracy is also better at 4bit precision than Qwen3.8 was. B-line has support for Qwen 3.8, but it downloads Qwen38-flash-next-w4a16-intel, a 180GB model!! The quantized model vLLM ran was only 30GB. Nevertheless the token generation was in the ~90 tokens/second on agentic mix, about the same as vLLM. </p>
 <p>Optimized engines and  quantized models go hand in hand. A GPU has a selection of native data types FP64, FP32, TF32, FP16, FP8, NVFP4, INT8, INT4. Some data types are very similar between architectures, but it affects how much information that can be packed into them and the precision.</p>
 <p>When the model is trained the precision is chosen, it is often FP16, or BF16 if they target Nvidia first. The difference between FP16 and BF16 is how they split those 16 bits between range (exponent) and precision (mantissa). Quantized models use a data type with less precision FP8, NVFP4, INT4. Hence it is important to select a model that is compatible with your GPUs hardware. On hugging face one can see 2104 quantizations for the Qwen4-35B-A3B model. </p>
-<figure class="post__image"><img loading="lazy" src="https://codelikeits1999.com/media/posts/5/bline-models-quant.png" alt="" width="519" height="211" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://codelikeits1999.com/media/posts/5/responsive/bline-models-quant-xs.png 640w ,https://codelikeits1999.com/media/posts/5/responsive/bline-models-quant-sm.png 768w ,https://codelikeits1999.com/media/posts/5/responsive/bline-models-quant-md.png 1024w ,https://codelikeits1999.com/media/posts/5/responsive/bline-models-quant-lg.png 1366w ,https://codelikeits1999.com/media/posts/5/responsive/bline-models-quant-xl.png 1600w ,https://codelikeits1999.com/media/posts/5/responsive/bline-models-quant-2xl.png 1920w">
+<figure class="post__image"><img loading="lazy" src="https://codelikeits1999.com/media/posts/5/bline-models-quant.png" alt="" width="519" height="211" sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://codelikeits1999.com/media/posts/5/responsive/bline-models-quant-xs.png 300w ,https://codelikeits1999.com/media/posts/5/responsive/bline-models-quant-sm.png 480w ,https://codelikeits1999.com/media/posts/5/responsive/bline-models-quant-md.png 768w ,https://codelikeits1999.com/media/posts/5/responsive/bline-models-quant-lg.png 1024w">
 <figcaption>2104 different quanizations for the same model</figcaption>
 </figure>
-<figure class="post__image"><img loading="lazy" src="https://codelikeits1999.com/media/posts/5/bline-quant-4bit.png" alt="" width="480" height="72" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://codelikeits1999.com/media/posts/5/responsive/bline-quant-4bit-xs.png 640w ,https://codelikeits1999.com/media/posts/5/responsive/bline-quant-4bit-sm.png 768w ,https://codelikeits1999.com/media/posts/5/responsive/bline-quant-4bit-md.png 1024w ,https://codelikeits1999.com/media/posts/5/responsive/bline-quant-4bit-lg.png 1366w ,https://codelikeits1999.com/media/posts/5/responsive/bline-quant-4bit-xl.png 1600w ,https://codelikeits1999.com/media/posts/5/responsive/bline-quant-4bit-2xl.png 1920w">
+<figure class="post__image"><img loading="lazy" src="https://codelikeits1999.com/media/posts/5/bline-quant-4bit.png" alt="" width="480" height="72" sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://codelikeits1999.com/media/posts/5/responsive/bline-quant-4bit-xs.png 300w ,https://codelikeits1999.com/media/posts/5/responsive/bline-quant-4bit-sm.png 480w ,https://codelikeits1999.com/media/posts/5/responsive/bline-quant-4bit-md.png 768w ,https://codelikeits1999.com/media/posts/5/responsive/bline-quant-4bit-lg.png 1024w">
 <figcaption>Notice 4bit at the end</figcaption>
 </figure>
 <p>The model above is using the MLX format, which is apple silicon specific. The data type is 4 bit. I cannot tell if it is FP4 or INT4.</p>
 <p>B-line uses nxtlvltech/Qwen4-35B-A3B-B-Line-int4 (huggingface) model. It only targets the Intel Battlemage architecture. Leverages the platform in every way.</p>
 <p>I now have Qwen4 model that gives me 400+ tokens/s for a single user. It is as good or better than my previous Qwen3.8 model, and much faster. For concurrent multiuser  requests it seems to ba able to deliver 1000+ tokens/s.</p>
-<figure class="post__image"><img loading="lazy" src="https://codelikeits1999.com/media/posts/5/bline-speed.png" alt="" width="600" height="374" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://codelikeits1999.com/media/posts/5/responsive/bline-speed-xs.png 640w ,https://codelikeits1999.com/media/posts/5/responsive/bline-speed-sm.png 768w ,https://codelikeits1999.com/media/posts/5/responsive/bline-speed-md.png 1024w ,https://codelikeits1999.com/media/posts/5/responsive/bline-speed-lg.png 1366w ,https://codelikeits1999.com/media/posts/5/responsive/bline-speed-xl.png 1600w ,https://codelikeits1999.com/media/posts/5/responsive/bline-speed-2xl.png 1920w">
+<figure class="post__image"><img loading="lazy" src="https://codelikeits1999.com/media/posts/5/bline-speed.png" alt="" width="600" height="374" sizes="(min-width: 920px) 703px, (min-width: 700px) calc(82vw - 35px), calc(100vw - 81px)" srcset="https://codelikeits1999.com/media/posts/5/responsive/bline-speed-xs.png 300w ,https://codelikeits1999.com/media/posts/5/responsive/bline-speed-sm.png 480w ,https://codelikeits1999.com/media/posts/5/responsive/bline-speed-md.png 768w ,https://codelikeits1999.com/media/posts/5/responsive/bline-speed-lg.png 1024w">
 <figcaption>Speed results</figcaption>
 </figure>
 <h2>How I use my AI</h2>
@@ -125,7 +125,7 @@
         <updated>2026-12-25T18:08:45+01:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Choosing the LLM Inference Engine For a home lab the best engine is the one you can setup yourself. One that has good enough performance and that just runs. Only the API endpoint is considered. http://localhost:8000/v1. The endpoint can be used as a replacement in&hellip;
+                    Choosing the LLM Inference Engine For a home lab the best engine is the one you can setup yourself. One that has good enough performance&hellip;
                 ]]>
             </summary>
         <content type="html">
@@ -180,7 +180,7 @@
         <updated>2026-12-25T17:04:24+01:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Hardware considerations when hosting local AI I have learned a lot trying to host a local LLM. Choosing the right hardware, OS, and inference engine is crucial. In this first part we will go through important hardware considerations. It started as an interest in hosting&hellip;
+                    Hardware considerations when hosting local AI I have learned a lot trying to host a local LLM. Choosing the right hardware, OS, and inference engine&hellip;
                 ]]>
             </summary>
         <content type="html">
@@ -343,7 +343,7 @@
         <updated>2026-12-05T17:25:04+01:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Adding LLM Provider The builtin chat windows in Vscode can use your local llm. Either by adding or modifying the file ~/.copilot/providers.json { "providers": [ { "name": "local", "type": "openai", "baseUrl": "http://localhost:8000/v1", "apiKey": "key-not-needed" } ], "models": [ { "id": "Qwen38-27B", "provider": "local", "maxPromptTokens": 32768, "maxOutputTokens":&hellip;
+                    Adding LLM Provider The builtin chat windows in Vscode can use your local llm. Either by adding or modifying the file ~/.copilot/providers.json { "providers": [ {&hellip;
                 ]]>
             </summary>
         <content type="html">
@@ -387,7 +387,7 @@
         <updated>2026-01-26T17:29:10+01:00</updated>
             <summary type="html">
                 <![CDATA[
-                    Sun Microsystems was a company that created reliable, compact, and affordable machines. Aimed to bring the power and reliabity of mainframes to the people. It had error correcting memory, hot swappable powersupplies, hotswappable CPUs. It was built to not fail and just keep running. Even&hellip;
+                    Sun Microsystems was a company that created reliable, compact, and affordable machines. Aimed to bring the power and reliabity of mainframes to the people. It&hellip;
                 ]]>
             </summary>
         <content type="html">
