@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://codelikeits1999.com/sun-microsystems.html",
+            "url": "https://codelikeits1999.com/sun-microsystems.html",
+            "title": "Sun Microsystems and the Sparc",
+            "summary": "Sun Microsystems was a company that created reliable, compact, and affordable machines. Aimed to bring the power and reliabity of mainframes to the people. It&hellip;",
+            "content_html": "<p>Sun Microsystems was a company that created reliable, compact, and affordable machines. Aimed to bring the power and reliabity of mainframes to the people.</p><p>It had error correcting memory, hot swappable powersupplies, hotswappable CPUs. It was built to not fail and just keep running. Even though production, halted almost 2 decades ago. There are still Sun machines running in production today.</p><p>In 1995 linux was just for hobbyists still. It was just for PC hardware, and the driver support was terrible. If you bought a new graphics card, scsi card, or motherboard, it was simply not supported.</p><p>For universities Sun machines were popular. The machines could often be bought with heavy discounts. Everything was networked. We had some sparc machines, that booted its OS from the network. Our home folder was available everywhere. The same experience was not at all available on Windows.</p><p>Sun was a very innovative company. They created the Network File System (NFS), Java, and supported many open source initiatives like Open Office, MySQL, VirtualBox. I believe its downfall was that it couldn’t keep itself competitive with to the PC architecture with respect to performance/cost ratio.</p><p>Back in the days. Buying a Sun machine as an individual was just far out of the budget. They could easily cost 8-10x of the price of a budget PC. That is why Linux became popular. You could run it on your PC for free.</p><p>Today in 2026 I own 3 Sun machines.</p><ul>\n<li>Sun Ultra 60 - A Dual CPU Ultrasparc IIi</li>\n<li>Sun Ultra 45 - A Single CPU Ultrasparc IIIi</li>\n<li>Sun T1000 T1 Niagara - Multicore machine</li>\n</ul>\n<p>The Sun Ultra 45 was the last workstation Sun ever produced. It has some more PC like connectors, like DVI-I connector for the graphics card, and compatibility with sata drives.</p>",
+            "author": {
+                "name": "Mattias Hogstrom"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-28T23:01:10+01:00",
+            "date_modified": "2026-12-28T23:02:22+01:00"
+        },
+        {
             "id": "https://codelikeits1999.com/lessons-from-the-ai-home-lab-power-save-part-4.html",
             "url": "https://codelikeits1999.com/lessons-from-the-ai-home-lab-power-save-part-4.html",
             "title": "Lessons From The AI Home Lab - Power Save - Part 4",
@@ -78,20 +92,6 @@
             ],
             "date_published": "2026-12-05T17:25:04+01:00",
             "date_modified": "2026-12-05T17:25:04+01:00"
-        },
-        {
-            "id": "https://codelikeits1999.com/sun-microsystems-and-sparc.html",
-            "url": "https://codelikeits1999.com/sun-microsystems-and-sparc.html",
-            "title": "Sun Microsystems &amp; Sparc",
-            "summary": "Sun Microsystems was a company that created reliable, compact, and affordable machines. Aimed to bring the power and reliabity of mainframes to the people. It&hellip;",
-            "content_html": "<p>Sun Microsystems was a company that created reliable, compact, and affordable machines. Aimed to bring the power and reliabity of mainframes to the people.</p><p>It had error correcting memory, hot swappable powersupplies, hotswappable CPUs. It was built to not fail and just keep running. Even though production, halted almost 2 decades ago. There are still Sun machines running in production today.</p><p>In 1995 linux was just for hobbyists still. It was just for PC hardware, and the driver support was terrible. If you bought a new graphics card, scsi card, or motherboard, it was simply not supported.</p><p>For universities Sun machines were popular. The machines could often be bought with heavy discounts. Everything was networked. We had some sparc machines, that booted its OS from the network. Our home folder was available everywhere. The same experience was not at all available on Windows.</p><p>Sun was a very innovative company. They created the Network File System (NFS), Java, and supported many open source initiatives like Open Office, MySQL, VirtualBox. I believe its downfall was that it couldn’t keep itself competitive with to the PC architecture with respect to performance/cost ratio.</p><p>Back in the days. Buying a Sun machine as an individual was just far out of the budget. They could easily cost 8-10x of the price of a budget PC. That is why Linux became popular. You could run it on your PC for free.</p><p>Today in 2026 I own 3 Sun machines.</p><ul>\n<li>Sun Ultra 60 - A Dual CPU Ultrasparc IIi</li>\n<li>Sun Ultra 45 - A Single CPU Ultrasparc IIIi</li>\n<li>Sun T1000 T1 Niagara - Multicore machine</li>\n</ul>\n<p>The Sun Ultra 45 was the last workstation Sun ever produced. It has some more PC like connectors, like DVI-I connector for the graphics card, and compatibility with sata drives.</p>",
-            "author": {
-                "name": "Mattias Hogstrom"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-01-26T17:29:10+01:00",
-            "date_modified": "2026-12-28T09:42:57+01:00"
         }
     ]
 }
